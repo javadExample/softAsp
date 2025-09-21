@@ -1,0 +1,6 @@
+@soft98Asp_HostAddress = http://localhost:5169
+
+GET {{soft98Asp_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
